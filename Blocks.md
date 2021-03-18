@@ -1,1 +1,1 @@
-This is a list of currently announced blocks for Infinite 2DCraft.
+This is a list of currently announced blocks for Inmetanty.
