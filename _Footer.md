@@ -1,1 +1,1 @@
-[Home](https://github.com/qwertious/INMETANTY/wiki/Home) - [blocks](https://github.com/qwertious/INMETANTY/wiki/Blocks) - [biomes](https://github.com/qwertious/INMETANTY/wiki/Biomes) - [sections](https://github.com/qwertious/INMETANTY/wiki/Sections) - [dimensions](https://github.com/qwertious/INMETANTY/wiki/Dimensions)
+[Home](https://github.com/qwertious/INMETANTY/wiki/Home) - [blocks](https://github.com/qwertious/INMETANTY/wiki/Blocks) - [biomes](https://github.com/qwertious/INMETANTY/wiki/Biomes) - [dimensions](https://github.com/qwertious/INMETANTY/wiki/Dimensions)
